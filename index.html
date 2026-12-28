@@ -1307,29 +1307,26 @@
            target="_blank"
            href="">PG</a>
       </div>
-      <pre class="selected result nohighlight" data-transform="updateExample"
-           data-frame="Sample library frame with @default value"
-           data-result-for="Flattened library objects">
+      <pre class="selected framed result nohighlight" data-transform="updateExample"
+           data-frame="Sample library frame with @default type"
+           data-result-for="Typeless library objects">
       <!--
       {
         "@context": {"@vocab": "http://example.org/"},
-        "@graph": [{
-          "@id": "http://example.org/library",
-          "@type": "Library",
+        "@id": "http://example.org/library",
+        "@type": "Library",
+        "contains": {
+          "@id": "http://example.org/library/the-republic",
+          ****"@type": "Book"****,
           "contains": {
-            "@id": "http://example.org/library/the-republic",
-            ****"@type": "Book"****,
-            "contains": {
-              "@id": "http://example.org/library/the-republic#introduction",
-              ****"@type": "Chapter"****,
-              "description": "An introductory chapter on The Republic.",
-              "title": "The Introduction"
-            },
-            "creator": "Plato",
-            "description": "A great book.",
-            "title": "The Republic"
-          }
-        }]
+            "@id": "http://example.org/library/the-republic#introduction",
+            ****"@type": "Chapter"****,
+            "description": "An introductory chapter on The Republic.",
+            "title": "The Introduction"
+          },
+          "creator": "Plato",
+          "title": "The Republic"
+        }
       }
       -->
       </pre>
