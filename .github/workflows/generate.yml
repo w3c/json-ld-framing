@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.2.2
+          ruby-version: '3.2'
       - name: Install dependencies
         run:  bundle install
       - name: Generate Test Manifests
@@ -26,6 +26,9 @@ jobs:
       #- name: Generate Report
       #  run:  (cd reports; rake)
       - uses: stefanzweifel/git-auto-commit-action@v4
+        # Commit only on pull requests from this repository: the token cannot push
+        # to a fork, and changes reach main through pull requests.
+        if: github.event.pull_request.head.repo.full_name == github.repository
         with:
           commit_message: Automated report generation
           commit_user_name: Report generation bot
