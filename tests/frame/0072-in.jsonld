@@ -1,0 +1,12 @@
+{
+  "@context": {"ex": "http://example.org/"},
+  "@graph": [{
+    "@id": "ex:Sub1",
+    "@type": "ex:Type1",
+    "ex:p": "foo"
+  }, {
+    "@id": "ex:Sub2",
+    "@type": "ex:Type1",
+    "ex:p": "bar"
+  }]
+}

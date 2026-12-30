@@ -630,6 +630,15 @@
       "expect": "frame/0070-out.jsonld",
       "option": {"specVersion": "json-ld-1.1"}
     }, {
+      "@id": "#t0072",
+      "@type": ["jld:PositiveEvaluationTest", "jld:FrameTest"],
+      "name": "Match on @id with wildcard @type",
+      "purpose": "A wildcard @type does not cause a node with a different @id to match.",
+      "input": "frame/0072-in.jsonld",
+      "frame": "frame/0072-frame.jsonld",
+      "expect": "frame/0072-out.jsonld",
+      "option": {"specVersion": "json-ld-1.1"}
+    }, {
       "@id": "#teo01",
       "@type": ["jld:PositiveEvaluationTest", "jld:FrameTest"],
       "name": "@embed true/false",

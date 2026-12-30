@@ -2496,7 +2496,7 @@
       <li>If <var>property</var> is <code>@id</code>:
         <ol>
           <li><var>property</var> matches if the <code>@id</code> property in frame includes any <a>IRI</a> in <var>values</var>.</li>
-          <li>Otherwise, <var>property</var> matches if the <code>@type</code> property in <var>frame</var> is <code><a>wildcard</a></code> or <code><a>match none</a></code>.</li>
+          <li>Otherwise, <var>property</var> matches if the <code>@id</code> property in <var>frame</var> is <code><a>wildcard</a></code>.</li>
         </ol>
         <div class="note">Framing works on <a>map of flattened subjects</a>,
           and the act of flattening ensures that all subjects have an
@@ -3159,6 +3159,10 @@ becomes a W3C Recommendation.</p>
       as {{JsonLdOptions/omitGraph}} is an API option, not a <a>framing keyword</a>.
     </li>
     <li>Use <a>code point order</a> as a better definition for the more vague "lexicographical order".</li>
+    <li>Corrected matching on `@id` in <a href="#frame-matching" class="sectionRef"></a>
+      to check the `@id` property of the frame instead of `@type`.
+      A value of <a>match none</a> no longer matches, consistent with the note on that step.
+      This is in response to <a href="https://github.com/w3c/json-ld-framing/issues/197">Issue 197</a>.</li>
   </ul>
 </section>
 
